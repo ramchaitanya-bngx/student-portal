@@ -1,11 +1,3 @@
-Nice, that’s the right instinct 👍
-A good **README** makes your project look *professional* and *production-ready*.
-
-Below is a **clean, industry-style `README.md`** tailored exactly to **your project** (Student Portal Servlet App + Jenkins + Maven + Tomcat on 8081).
-
-You can copy-paste this directly into a `README.md` file in your repo.
-
----
 
 # 🎓 Student Portal – Java Web Application
 
@@ -174,5 +166,6 @@ GitHub → Jenkins → Maven Build → WAR → Tomcat Deployment
 
 **Ram Chaitanya**
 GitHub: [ramchaitanya-bngx](https://github.com/ramchaitanya-bngx)
+
 
 
