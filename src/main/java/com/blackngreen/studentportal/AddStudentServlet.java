@@ -39,7 +39,7 @@ public class AddStudentServlet extends HttpServlet {
             out.println("<body>");
 
             out.println("<header>");
-            out.println("<h1>Student Portal</h1>");
+            out.println("<h1>Harry Potter is a good film</h1>");
             out.println("<nav>");
             out.println("<ul>");
             out.println("<li><a href='index.html'>Home</a></li>");
